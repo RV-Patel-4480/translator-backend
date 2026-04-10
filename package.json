@@ -1,0 +1,42 @@
+{
+  "name": "deepl-tool",
+  "version": "1.0.0",
+  "description": "DeepL Tool Can Help To Translate Language In Multiple Languages.",
+  "keywords": [
+    "NodeJS",
+    "ExpressJS",
+    "DeepL",
+    "Translator",
+    "TypeScript"
+  ],
+  "license": "ISC",
+  "author": "RV Patel",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev:local": "cross-env NODE_ENV=local ts-node-dev --respawn --transpile-only src/server.ts",
+    "dev": "cross-env NODE_ENV=development ts-node-dev --respawn --transpile-only src/server.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "axios": "^1.15.0",
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.3.2",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "langbly": "^0.3.0",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^6.0.2",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0"
+  }
+}
